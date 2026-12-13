@@ -10,6 +10,7 @@ This repository contains my electrical engineering learning notes and practice p
 - DIgSILENT PowerFactory
 - MATLAB and Simulink
 - Circuit analysis and power systems
+- Electrical machines
 
 ## Purpose
 
