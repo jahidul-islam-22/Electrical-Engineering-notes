@@ -1,6 +1,6 @@
 # Electrical Engineering Notes
 
-This repository contains my electrical engineering learning notes and practice projects.
+This repository contains my **electrical engineering** learning notes and practice projects.
 
 ## Learning Areas
 
